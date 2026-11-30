@@ -8,6 +8,7 @@ export type Reply = {english:string;tamil:string;mode:string;topic:string;page:n
 export type Screen = 'home'|'library'|'studio'|'practice'|'progress'|'settings'
 export const stages = ['Familiar language','Bilingual concepts','Guided English','Independent English']
 export async function api<T>(path:string, init?:RequestInit):Promise<T> {
+  if (process.env.NEXT_PUBLIC_KV_HOSTED === '1') return (await import('../hosting/browser')).hostedApi<T>(path,init);
   const res = await fetch('/api/'+path,{cache:'no-store',...init});
   if(!res.ok) {
     const body = await res.json().catch(()=>({}));

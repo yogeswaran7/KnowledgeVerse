@@ -1,0 +1,281 @@
+[
+  [
+    {
+      "id": "1-0",
+      "ta": "சூரிய ஒளிக்கு இணையான ஆங்கிலச் சொல் எது?",
+      "choices": [
+        "water",
+        "sunlight",
+        "leaf"
+      ],
+      "groups": [
+        [
+          "sunlight"
+        ]
+      ],
+      "model": "sunlight",
+      "hint": "Sun என்றால் சூரியன்.",
+      "skill": "recognition"
+    },
+    {
+      "id": "1-1",
+      "ta": "தண்ணீருக்கு இணையான ஆங்கிலச் சொல் எது?",
+      "choices": [
+        "oxygen",
+        "leaf",
+        "water"
+      ],
+      "groups": [
+        [
+          "water"
+        ]
+      ],
+      "model": "water",
+      "hint": "Water என்ற சொல்லை நினைவுகூருங்கள்.",
+      "skill": "recognition"
+    },
+    {
+      "id": "1-2",
+      "ta": "இலை என்பதன் ஆங்கிலச் சொல் எது?",
+      "choices": [
+        "leaf",
+        "soil",
+        "sun"
+      ],
+      "groups": [
+        [
+          "leaf"
+        ]
+      ],
+      "model": "leaf",
+      "hint": "Leaf என்றால் இலை.",
+      "skill": "recognition"
+    }
+  ],
+  [
+    {
+      "id": "2-0",
+      "ta": "தண்ணீர் என்பதை ஆங்கிலத்தில் நினைவுகூர்ந்து சொல்லுங்கள்.",
+      "choices": [],
+      "groups": [
+        [
+          "water"
+        ]
+      ],
+      "model": "water",
+      "hint": "இந்தச் சொல் W என்ற எழுத்தில் தொடங்கும்.",
+      "skill": "recall"
+    },
+    {
+      "id": "2-1",
+      "ta": "இலை என்பதை ஆங்கிலத்தில் நினைவுகூர்ந்து சொல்லுங்கள்.",
+      "choices": [],
+      "groups": [
+        [
+          "leaf",
+          "leaves"
+        ]
+      ],
+      "model": "leaf",
+      "hint": "இந்தச் சொல் L என்ற எழுத்தில் தொடங்கும்.",
+      "skill": "recall"
+    },
+    {
+      "id": "2-2",
+      "ta": "சூரிய ஒளி என்பதை ஆங்கிலத்தில் நினைவுகூர்ந்து சொல்லுங்கள்.",
+      "choices": [],
+      "groups": [
+        [
+          "sunlight",
+          "sunshine"
+        ]
+      ],
+      "model": "sunlight",
+      "hint": "Sun + light.",
+      "skill": "recall"
+    }
+  ],
+  [
+    {
+      "id": "3-0",
+      "ta": "“Leaves absorb light” என்றால் என்ன?",
+      "choices": [
+        "இலைகள் ஒளியை உறிஞ்சுகின்றன",
+        "வேர்கள் ஒளியை வெளியிடுகின்றன",
+        "இலைகள் மண்ணை உருவாக்குகின்றன"
+      ],
+      "groups": [
+        [
+          "உறிஞ்சுகின்றன",
+          "absorb light"
+        ]
+      ],
+      "model": "Leaves absorb light.",
+      "hint": "Absorb என்றால் உறிஞ்சுதல்.",
+      "skill": "phrase"
+    },
+    {
+      "id": "3-1",
+      "ta": "“Roots take in water” என்றால் என்ன?",
+      "choices": [
+        "வேர்கள் நீரை உறிஞ்சுகின்றன",
+        "இலைகள் உலர்கின்றன",
+        "நீர் ஆவியாகிறது"
+      ],
+      "groups": [
+        [
+          "வேர்கள் நீரை உறிஞ்சுகின்றன",
+          "roots take in water"
+        ]
+      ],
+      "model": "Roots take in water.",
+      "hint": "Roots என்றால் வேர்கள்.",
+      "skill": "phrase"
+    },
+    {
+      "id": "3-2",
+      "ta": "“Release oxygen” என்றால் என்ன?",
+      "choices": [
+        "நீரை உறிஞ்சுதல்",
+        "ஆக்சிஜனை வெளியிடுதல்",
+        "ஒளியைப் பெறுதல்"
+      ],
+      "groups": [
+        [
+          "ஆக்சிஜனை வெளியிடுதல்",
+          "release oxygen"
+        ]
+      ],
+      "model": "Plants release oxygen.",
+      "hint": "Release என்றால் வெளியிடுதல்.",
+      "skill": "phrase"
+    }
+  ],
+  [
+    {
+      "id": "4-0",
+      "ta": "வாக்கியத்தை நிறைவு செய்யுங்கள்: Plants use ____ to make food.",
+      "choices": [],
+      "groups": [
+        [
+          "sunlight",
+          "light",
+          "sunshine"
+        ]
+      ],
+      "model": "Plants use sunlight to make food.",
+      "hint": "சூரிய ஒளிக்கு ஆங்கிலத்தில் sunlight என்று பெயர்.",
+      "skill": "supported"
+    },
+    {
+      "id": "4-1",
+      "ta": "வாக்கியத்தை நிறைவு செய்யுங்கள்: Roots take in ____.",
+      "choices": [],
+      "groups": [
+        [
+          "water"
+        ]
+      ],
+      "model": "Roots take in water.",
+      "hint": "செடிக்கு ஊற்றும் திரவம் எது?",
+      "skill": "supported"
+    },
+    {
+      "id": "4-2",
+      "ta": "வாக்கியத்தை நிறைவு செய்யுங்கள்: Leaves release ____.",
+      "choices": [],
+      "groups": [
+        [
+          "oxygen"
+        ]
+      ],
+      "model": "Leaves release oxygen.",
+      "hint": "நாம் சுவாசிக்கப் பயன்படுத்தும் வாயு.",
+      "skill": "supported"
+    }
+  ],
+  [
+    {
+      "id": "5-0",
+      "ta": "செடி உணவு தயாரிப்பதில் ஒளியின் பங்கை உங்கள் சொந்த ஆங்கில வாக்கியத்தில் விளக்குங்கள்.",
+      "choices": [],
+      "groups": [
+        [
+          "plant",
+          "plants",
+          "leaf",
+          "leaves"
+        ],
+        [
+          "use",
+          "uses",
+          "need",
+          "needs",
+          "absorb",
+          "absorbs"
+        ],
+        [
+          "sunlight",
+          "light"
+        ],
+        [
+          "food",
+          "sugar",
+          "sugars"
+        ]
+      ],
+      "model": "Plants use sunlight to make food.",
+      "hint": "Plants use … to … என்ற வடிவத்தில் முயலுங்கள்.",
+      "skill": "independent"
+    },
+    {
+      "id": "5-1",
+      "ta": "செடிக்கு நீர் எப்படிக் கிடைக்கிறது? ஆங்கிலத்தில் ஒரு வாக்கியம் சொல்லுங்கள்.",
+      "choices": [],
+      "groups": [
+        [
+          "roots",
+          "root"
+        ],
+        [
+          "absorb",
+          "absorbs",
+          "take",
+          "takes",
+          "get",
+          "gets"
+        ],
+        [
+          "water"
+        ]
+      ],
+      "model": "Roots absorb water.",
+      "hint": "Roots … water.",
+      "skill": "independent"
+    },
+    {
+      "id": "5-2",
+      "ta": "நிழலில் உணவு தயாரிப்பு ஏன் குறைகிறது? ஆங்கிலத்தில் விளக்குங்கள்.",
+      "choices": [],
+      "groups": [
+        [
+          "less",
+          "little",
+          "reduced"
+        ],
+        [
+          "light",
+          "sunlight"
+        ],
+        [
+          "food",
+          "sugar",
+          "photosynthesis"
+        ]
+      ],
+      "model": "With less light the plant makes less food.",
+      "hint": "With less … the plant makes less …",
+      "skill": "independent"
+    }
+  ]
+]

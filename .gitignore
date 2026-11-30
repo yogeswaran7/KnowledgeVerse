@@ -44,3 +44,4 @@ playwright-report/
 submission/KnowledgeVerse_Source.zip
 
 .ruff_cache/
+/public/hosted/

@@ -93,3 +93,7 @@ Before a school pilot, test usability and accuracy with consenting adults and Ta
 The project ships original lesson materials. Third-party software retains its own licenses. A public repository permits viewing, and the project's existing rights reservation applies to original work. [Project license](LICENSE) · [Dependency notices](docs/THIRD_PARTY.md)
 
 **Verified on the prepared M4 Mac and from the clean source package.** The production build, lint, type-check, 16 unit tests and Chrome acceptance suite passed. The clean checkout ran the complete curated journey without private model files.
+
+## Public browser edition
+
+Run `bash scripts/build-hosted.sh` to generate the static browser edition in `out/`. Serve that directory at the root of an HTTPS site. PDF.js extracts text on the visitor’s device. IndexedDB keeps books, rubric results and world placements in that browser. The public classroom offers typed questions, curated answers and bundled Tamil narration. Live Whisper input and Ollama tutoring require the local Mac edition. Clear Profile data to reset the browser edition.

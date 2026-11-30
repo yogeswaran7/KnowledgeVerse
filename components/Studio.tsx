@@ -464,7 +464,7 @@ export default function Studio({ screen: raw }: { screen: string }) {
                       <a
                         aria-label="மாதிரி PDF பதிவிறக்கு"
                         className="help-icon"
-                        href="/api/sample/photosynthesis"
+                        href={process.env.NEXT_PUBLIC_KV_HOSTED==="1"?"/hosted/plants.pdf":"/api/sample/photosynthesis"}
                         download
                       >
                         <Download size={20} />
