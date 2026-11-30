@@ -1,0 +1,339 @@
+{
+  "id": "photosynthesis",
+  "title": "செடிகள் உணவு தயாரிப்பது எப்படி?",
+  "file": "Class 5 Science — How Plants Make Food.pdf",
+  "subject": "அறிவியல்",
+  "description": "ஐந்தாம் வகுப்பு · ஒளிச்சேர்க்கை",
+  "pageCount": 3,
+  "topics": [
+    {
+      "id": "energy",
+      "title": "ஒளிச்சேர்க்கை",
+      "page": 1,
+      "source": "Place a bean plant near a bright window. Its green leaves capture energy from sunlight. A green pigment called chlorophyll absorbs light. The leaf uses this energy to make sugar. Making food with light is called photosynthesis.",
+      "en": "Place a bean plant near a bright window. Its green leaves capture energy from sunlight. A green pigment called chlorophyll absorbs light. The leaf uses this energy to make sugar. Making food with light is called photosynthesis.",
+      "ta": "ஒளிச்சேர்க்கையில் செடியின் இலைகள் சூரிய ஒளியைப் பயன்படுத்தி உணவு தயாரிக்கின்றன. இலையில் உள்ள பச்சையம் ஒளியைப் பெறுகிறது.",
+      "glossary": [
+        {
+          "en": "sunlight",
+          "ta": "சூரிய ஒளி"
+        },
+        {
+          "en": "water",
+          "ta": "தண்ணீர்"
+        },
+        {
+          "en": "leaf",
+          "ta": "இலை"
+        },
+        {
+          "en": "oxygen",
+          "ta": "ஆக்சிஜன்"
+        },
+        {
+          "en": "carbon dioxide",
+          "ta": "கார்பன் டைஆக்சைடு"
+        },
+        {
+          "en": "chlorophyll",
+          "ta": "பச்சையம்"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sunlight",
+          "en": "What provides energy for a plant to make food?",
+          "ta": "செடி உணவு தயாரிக்க ஆற்றல் எதிலிருந்து கிடைக்கிறது?",
+          "kind": "recall",
+          "hint": "ஜன்னல் அருகே செடியின் இலைகளில் என்ன படுகிறது?",
+          "choices": [
+            "சூரிய ஒளி",
+            "மண்ணில் உள்ள கற்கள்",
+            "காற்றின் ஓசை"
+          ],
+          "model": "Plants use sunlight to make food.",
+          "points": [
+            {
+              "label": "சூரிய ஒளி",
+              "aliases": [
+                "sunlight",
+                "sun",
+                "light",
+                "solar energy",
+                "சூரிய ஒளி",
+                "சூரியன்",
+                "ஒளி",
+                "வெயில்",
+                "veyil",
+                "sooriya oli"
+              ]
+            }
+          ],
+          "marks": 1,
+          "page": 1
+        },
+        {
+          "id": "materials",
+          "en": "Which two materials does a leaf use to make sugar?",
+          "ta": "இலை சர்க்கரை தயாரிக்கப் பயன்படுத்தும் இரண்டு பொருட்கள் எவை?",
+          "kind": "understanding",
+          "hint": "ஒன்று வேர் வழியாகவும் மற்றொன்று காற்றிலிருந்தும் வருகிறது.",
+          "choices": [
+            "ஆக்சிஜனும் மணலும்",
+            "நீரும் கார்பன் டைஆக்சைடும்",
+            "உப்பும் மண்ணும்"
+          ],
+          "model": "Leaves use water and carbon dioxide to make sugar.",
+          "points": [
+            {
+              "label": "தண்ணீர்",
+              "aliases": [
+                "water",
+                "h2o",
+                "நீர்",
+                "தண்ணீர்",
+                "தண்ணி",
+                "thanni",
+                "neer",
+                "நீரும்",
+                "தண்ணீரும்"
+              ]
+            },
+            {
+              "label": "கார்பன் டைஆக்சைடு",
+              "aliases": [
+                "carbon dioxide",
+                "co2",
+                "கார்பன் டைஆக்சைடு",
+                "கார்பன் டை ஆக்சைடு",
+                "கரியமில வாயு",
+                "கார்பன் டைஆக்சைடும்",
+                "கார்பன் டை ஆக்சைடும்"
+              ]
+            }
+          ],
+          "marks": 2,
+          "page": 2
+        },
+        {
+          "id": "shade",
+          "en": "A screen blocks most light from one plant. What changes and why?",
+          "ta": "ஒரு செடிக்கு நிழல் அதிகமாகிறது. அதன் உணவு தயாரிப்பில் என்ன மாற்றம் வரும்? ஏன்?",
+          "kind": "application",
+          "hint": "பச்சையம் எந்த ஆற்றலைப் பெறுகிறது என்று யோசியுங்கள்.",
+          "choices": [
+            "வேர் மண்ணை உணவாக மாற்றும்",
+            "நிழலால் அதிக உணவு கிடைக்கும்",
+            "உணவு தயாரிப்பு குறையும்; ஒளி குறைவாகக் கிடைக்கும்"
+          ],
+          "model": "It makes less food because it gets less light.",
+          "points": [
+            {
+              "label": "உணவு தயாரிப்பு குறைதல்",
+              "aliases": [
+                "less food",
+                "less sugar",
+                "little sugar",
+                "less glucose",
+                "slows",
+                "slower",
+                "குறையும்",
+                "குறைகிறது",
+                "குறைவாக",
+                "குறையும்",
+                "மெதுவாக",
+                "குறைந்து"
+              ]
+            },
+            {
+              "label": "சூரிய ஒளி",
+              "aliases": [
+                "sunlight",
+                "sun",
+                "light",
+                "solar energy",
+                "சூரிய ஒளி",
+                "சூரியன்",
+                "ஒளி",
+                "வெயில்",
+                "veyil",
+                "sooriya oli"
+              ]
+            }
+          ],
+          "marks": 2,
+          "page": 3
+        }
+      ],
+      "core": true
+    },
+    {
+      "id": "materials",
+      "title": "நீரும் காற்றும்",
+      "page": 2,
+      "source": "Roots take in water. It travels through the stem to the leaves. Carbon dioxide enters a leaf through tiny openings. During photosynthesis the plant uses water and carbon dioxide to build sugar. Oxygen goes back into the air. Trace a carbon atom from the air to the sugar in a leaf.",
+      "en": "Roots take in water. It travels through the stem to the leaves. Carbon dioxide enters a leaf through tiny openings. During photosynthesis the plant uses water and carbon dioxide to build sugar. Oxygen goes back into the air. Trace a carbon atom from the air to the sugar in a leaf.",
+      "ta": "வேர்கள் எடுத்துக்கொள்ளும் நீர் தண்டு வழியாக இலையை அடைகிறது. காற்றில் உள்ள கார்பன் டைஆக்சைடும் இலைக்குள் செல்கிறது. இவற்றிலிருந்து செடி சர்க்கரை தயாரித்து ஆக்சிஜனை வெளியிடுகிறது.",
+      "glossary": [
+        {
+          "en": "sunlight",
+          "ta": "சூரிய ஒளி"
+        },
+        {
+          "en": "water",
+          "ta": "தண்ணீர்"
+        },
+        {
+          "en": "leaf",
+          "ta": "இலை"
+        },
+        {
+          "en": "oxygen",
+          "ta": "ஆக்சிஜன்"
+        },
+        {
+          "en": "carbon dioxide",
+          "ta": "கார்பன் டைஆக்சைடு"
+        },
+        {
+          "en": "chlorophyll",
+          "ta": "பச்சையம்"
+        }
+      ],
+      "questions": [
+        {
+          "id": "materials",
+          "en": "Which two materials does a leaf use to make sugar?",
+          "ta": "இலை சர்க்கரை தயாரிக்கப் பயன்படுத்தும் இரண்டு பொருட்கள் எவை?",
+          "kind": "understanding",
+          "hint": "ஒன்று வேர் வழியாகவும் மற்றொன்று காற்றிலிருந்தும் வருகிறது.",
+          "choices": [
+            "ஆக்சிஜனும் மணலும்",
+            "நீரும் கார்பன் டைஆக்சைடும்",
+            "உப்பும் மண்ணும்"
+          ],
+          "model": "Leaves use water and carbon dioxide to make sugar.",
+          "points": [
+            {
+              "label": "தண்ணீர்",
+              "aliases": [
+                "water",
+                "h2o",
+                "நீர்",
+                "தண்ணீர்",
+                "தண்ணி",
+                "thanni",
+                "neer",
+                "நீரும்",
+                "தண்ணீரும்"
+              ]
+            },
+            {
+              "label": "கார்பன் டைஆக்சைடு",
+              "aliases": [
+                "carbon dioxide",
+                "co2",
+                "கார்பன் டைஆக்சைடு",
+                "கார்பன் டை ஆக்சைடு",
+                "கரியமில வாயு",
+                "கார்பன் டைஆக்சைடும்",
+                "கார்பன் டை ஆக்சைடும்"
+              ]
+            }
+          ],
+          "marks": 2,
+          "page": 2
+        }
+      ],
+      "core": false
+    },
+    {
+      "id": "shade",
+      "title": "நிழலில் வளரும் செடி",
+      "page": 3,
+      "source": "Two similar plants receive the same water and air. One grows in bright light. A screen shades the other. With less light available, the shaded plant can make less sugar. Predict a difference before moving either plant. Explain your prediction using evidence from the first two pages.",
+      "en": "Two similar plants receive the same water and air. One grows in bright light. A screen shades the other. With less light available, the shaded plant can make less sugar. Predict a difference before moving either plant. Explain your prediction using evidence from the first two pages.",
+      "ta": "இரண்டு செடிகளுக்கும் ஒரே அளவு நீரும் காற்றும் கிடைக்கின்றன. நிழலில் உள்ள செடிக்கு ஒளி குறைவாகக் கிடைப்பதால் அது தயாரிக்கும் உணவின் அளவு குறையும்.",
+      "glossary": [
+        {
+          "en": "sunlight",
+          "ta": "சூரிய ஒளி"
+        },
+        {
+          "en": "water",
+          "ta": "தண்ணீர்"
+        },
+        {
+          "en": "leaf",
+          "ta": "இலை"
+        },
+        {
+          "en": "oxygen",
+          "ta": "ஆக்சிஜன்"
+        },
+        {
+          "en": "carbon dioxide",
+          "ta": "கார்பன் டைஆக்சைடு"
+        },
+        {
+          "en": "chlorophyll",
+          "ta": "பச்சையம்"
+        }
+      ],
+      "questions": [
+        {
+          "id": "shade",
+          "en": "A screen blocks most light from one plant. What changes and why?",
+          "ta": "ஒரு செடிக்கு நிழல் அதிகமாகிறது. அதன் உணவு தயாரிப்பில் என்ன மாற்றம் வரும்? ஏன்?",
+          "kind": "application",
+          "hint": "பச்சையம் எந்த ஆற்றலைப் பெறுகிறது என்று யோசியுங்கள்.",
+          "choices": [
+            "வேர் மண்ணை உணவாக மாற்றும்",
+            "நிழலால் அதிக உணவு கிடைக்கும்",
+            "உணவு தயாரிப்பு குறையும்; ஒளி குறைவாகக் கிடைக்கும்"
+          ],
+          "model": "It makes less food because it gets less light.",
+          "points": [
+            {
+              "label": "உணவு தயாரிப்பு குறைதல்",
+              "aliases": [
+                "less food",
+                "less sugar",
+                "little sugar",
+                "less glucose",
+                "slows",
+                "slower",
+                "குறையும்",
+                "குறைகிறது",
+                "குறைவாக",
+                "குறையும்",
+                "மெதுவாக",
+                "குறைந்து"
+              ]
+            },
+            {
+              "label": "சூரிய ஒளி",
+              "aliases": [
+                "sunlight",
+                "sun",
+                "light",
+                "solar energy",
+                "சூரிய ஒளி",
+                "சூரியன்",
+                "ஒளி",
+                "வெயில்",
+                "veyil",
+                "sooriya oli"
+              ]
+            }
+          ],
+          "marks": 2,
+          "page": 3
+        }
+      ],
+      "core": false
+    }
+  ],
+  "uploaded": false,
+  "skipped": []
+}

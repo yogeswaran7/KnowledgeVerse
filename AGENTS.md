@@ -1,0 +1,1 @@
+Use synthetic or original fixtures. Keep runtime inference local and clearly label sample answers. Run the checks in README.md before handoff. Keep uploads, model weights, local environment and study history out of version control.
