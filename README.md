@@ -1,5 +1,7 @@
 # KnowledgeVerse
 
+[Open the live KnowledgeVerse demo](https://knowledgeverse-tamil-island.minichime4.chatgpt.site/)
+
 **Learn in Tamil. Grow in English. Build your own world.**
 
 A Tamil-speaking child can understand what a leaf does before knowing the word *photosynthesis*. KnowledgeVerse turns a readable textbook into short, page-linked missions. A learner can ask in Tamil, practise academic English at their own pace and earn a permanent object by demonstrating science understanding.
