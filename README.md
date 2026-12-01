@@ -92,9 +92,7 @@ Before a school pilot, test usability and accuracy with consenting adults and Ta
 ## Submission
 
 - [PDF pitch deck](submission/KnowledgeVerse_Pitch_Deck.pdf)
-- [Three-minute demonstration script and recording guide](submission/DEMO_SCRIPT.md)
-- [Implementation status and limitations](submission/IMPLEMENTATION_STATUS.md)
-- [Publication and submission checklist](submission/SUBMISSION_CHECKLIST.md)
+
 
 The project ships original lesson materials. Third-party software retains its own licenses. A public repository permits viewing, and the project's existing rights reservation applies to original work. [Project license](LICENSE) · [Dependency notices](docs/THIRD_PARTY.md)
 
