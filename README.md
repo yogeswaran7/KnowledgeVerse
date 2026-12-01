@@ -1,10 +1,16 @@
 # KnowledgeVerse
 
+[Open the live KnowledgeVerse demo](https://knowledgeverse-tamil-island.minichime4.chatgpt.site/)
+
 **Learn in Tamil. Grow in English. Build your own world.**
 
 A Tamil-speaking child can understand what a leaf does before knowing the word *photosynthesis*. KnowledgeVerse turns a readable textbook into short, page-linked missions. A learner can ask in Tamil, practise academic English at their own pace and earn a permanent object by demonstrating science understanding.
 
 ![KnowledgeVerse on desktop, showing the Tamil welcome screen and illustrated science island](submission/screenshots/home-desktop.png)
+
+## One-command Docker startup
+
+From the repository root with Docker Compose installed, run `docker compose up --build`. Open [KnowledgeVerse on port 8080](http://localhost:8080). The container serves the browser edition with local PDF processing, Tamil sample narration, English practice, mastery checks and saved rewards. No keys or model downloads are required. For live Whisper microphone input, use the Mac setup below.
 
 ## Start on this Mac
 

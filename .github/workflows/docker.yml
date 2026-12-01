@@ -1,0 +1,20 @@
+name: Docker startup
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up --build -d
+      - name: Check the homepage, classroom and original textbook
+        run: |
+          curl --retry 10 --retry-connrefused -fsS http://localhost:8080/ -o /tmp/home
+          grep -q KnowledgeVerse /tmp/home
+          curl -fsS http://localhost:8080/classroom/ -o /dev/null
+          curl -fsS http://localhost:8080/hosted/plants.pdf -o /tmp/book.pdf
+          head -c 5 /tmp/book.pdf | grep -q '%PDF-'
+      - if: always()
+        run: docker compose down

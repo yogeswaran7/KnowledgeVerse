@@ -1,0 +1,26 @@
+**
+!Dockerfile
+!package*.json
+!*.config.*
+!tsconfig.json
+!next-env.d.ts
+!app/
+!app/**
+!components/
+!components/Studio.tsx
+!components/Voice.tsx
+!components/WorldProfile.tsx
+!components/Journey.tsx
+!components/Island.tsx
+!lib/
+!lib/*.ts
+!hosting/
+!hosting/**
+!public/
+!public/narration/
+!public/narration/*.wav
+!scripts/
+!scripts/build-hosted.sh
+!samples/
+!samples/plants.json
+!samples/Class 5 Science — How Plants Make Food.pdf
